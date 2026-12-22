@@ -1,0 +1,49 @@
+{
+  "page": { "width": 841.89, "height": 595.28, "orientation": "landscape" },
+  "frame": { "x": 29, "y": 29, "width": 783.89, "height": 537.28, "lineWidth": 1.2 },
+  "college": {
+    "name": "CHERAN COLLEGE FOR WOMEN",
+    "affiliation": "(AFFILIATED TO BHARATHIAR UNIVERSITY, COIMBATORE)",
+    "address": "J.J NAGAR, ARASAMPALAYAM POST, TIRUPUR - 641 604. TAMIL NADU",
+    "contact": "04257 245511   principal@cwc.ac.in   www.cwc.ac.in",
+    "short": "Cheran College for Women",
+    "principal": "Dr. Senthil Vadivu Lakshmanan"
+  },
+  "header": {
+    "logo": { "x": 193, "y": 48, "width": 70, "height": 70 },
+    "details": { "x": 273, "y": 49, "width": 374 }
+  },
+  "title": { "certificateY": 156, "participationY": 200, "underlineY": 222, "underlineHalfWidth": 64 },
+  "body": {
+    "x": 140,
+    "width": 561.89,
+    "nameLabelWidth": 136,
+    "nameY": 260,
+    "nameUnderlineX": 284,
+    "nameUnderlineWidth": 417.89,
+    "collegeY": 302,
+    "collegeLabelWidth": 34,
+    "collegeUnderlineX": 182,
+    "collegeUnderlineWidth": 262,
+    "registerLabelX": 456,
+    "registerLabelWidth": 72,
+    "registerUnderlineX": 536,
+    "registerUnderlineWidth": 165.89,
+    "statementX": 110,
+    "statementY": 348,
+    "statementWidth": 621.89,
+    "statementFontSize": 11,
+    "statementLineGap": 8
+  },
+  "signature": {
+    "x": 291.95,
+    "y": 438,
+    "width": 258,
+    "lineY": 496,
+    "nameY": 504,
+    "titleY": 521,
+    "image": { "x": 350.95, "y": 438, "width": 140, "height": 56 }
+  },
+  "certificateId": { "x": 490, "y": 542, "width": 215 },
+  "corners": { "topRightWidth": 270, "topRightHeight": 180, "bottomLeftWidth": 300, "bottomLeftHeight": 205 }
+}
